@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Supercar Showcase</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="dashboard">
+    <header>
+      <h1>Supercar Showcase</h1>
+    </header>
+    
+    <main>
+      <!-- Filter Section -->
+      <div class="filters">
+        <label for="yearFilter">Filter by Year:</label>
+        <select id="yearFilter">
+          <option value="">All Years</option>
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+          <option value="2022">2022</option>
+          <option value="2015">2015</option>
+        </select>
+      </div>
+
+      <!-- Car List -->
+      <section class="car-list" id="carList">
+        <!-- Car cards will be dynamically inserted here -->
+      </section>
+    </main>
+    
+    <footer>
+      <p>© 2025 Supercar Marketplace</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
